@@ -3,7 +3,7 @@ the next step is setting up the correct namespace for your project. to do that o
 
 Select "Editor" from the settings list and scroll down to "Root namespace".  
 
-![sh](assets/images/rootname.png)
+![sh](/assets/images/rootname.png)
 
 You can either set your own project Namespace and adapt the code to the new Namespace or just input the default project
 namespace that requires no editing: "AIPlayGround" 
