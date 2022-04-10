@@ -42,5 +42,5 @@ Make a **NEED** that makes it feel unpleasant and an **interactable (Objects pro
 Want to make the AI killable?  
 Make a **NEED** call it Health make is awalys full and set it to destroy the gameObject if it reaches 0. Make an Object that shoot Bulets or something. Set the bullets as some sort of **interactable (Objects proprieties)** that trigger health loss on contact.
 
-It **SHOULD** be possible to make almost anything using this system.
+It **SHOULD** be possible to make almost anything using this system.  
 the part where the is actual code starts at the next part, but it's quite simple.
