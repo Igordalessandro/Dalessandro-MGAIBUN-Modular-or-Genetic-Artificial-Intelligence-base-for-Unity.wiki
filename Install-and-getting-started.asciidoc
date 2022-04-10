@@ -8,4 +8,4 @@ image::https://drive.google.com/uc?id=1Tr3UYV5tSLcfPB1IyQ9VwE9buPAz7JiZ[NameSpac
 You can either set your own project Namespace and adapt the code to the new Namespace or just input the default project
 namespace that requires no editing: "AIPlayGround"  
 
-If the AI fails to create eyes or feel hungry you did something wrong with the instalation.
+This step is needed since the AI is capable of creating scripted objects. If the AI fails to create eyes or feel hungry you did something wrong with the instalation.  
