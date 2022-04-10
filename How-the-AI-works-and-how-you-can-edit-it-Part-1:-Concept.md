@@ -54,4 +54,4 @@ I made 2 layers for the example sensor (eyeVision).
  -> Entities (things that the sensor will pick up)  
  -> Solid (things that may block raycast (vision))  
 
-  
+Examples used: Walls are solid, DevApples are entities.
