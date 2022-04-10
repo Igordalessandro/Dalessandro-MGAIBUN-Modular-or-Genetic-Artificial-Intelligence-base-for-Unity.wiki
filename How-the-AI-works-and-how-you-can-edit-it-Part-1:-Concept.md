@@ -45,4 +45,13 @@ Make a **NEED** call it Health make is awalys full and set it to destroy the gam
 It **SHOULD** be possible to make almost anything using this system. 
 the part where the is actual code starts at the next part, but it's quite simple.
 
-PS: i wonder if some one manages to makes it capable of abstract tought will it become conscious.
+PS: i wonder if some one manages to makes it capable of abstract tought will it become conscious. Like keeping track of food by memory/interpretation after it left the field of view.
+
+# Unity Layers
+
+I made 2 layers for the example sensor (eyeVision).  
+
+ -> Entities (things that the sensor will pick up)  
+ -> Solid (things that may block raycast (vision))  
+
+  
