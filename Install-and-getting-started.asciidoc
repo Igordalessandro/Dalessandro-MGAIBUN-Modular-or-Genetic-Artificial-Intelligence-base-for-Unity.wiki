@@ -3,7 +3,7 @@ the next step is setting up the correct namespace for your project. to do that o
 
 Select "Editor" from the settings list and scroll down to "Root namespace".  
 
-image::https://drive.google.com/uc?id=1Tr3UYV5tSLcfPB1IyQ9VwE9buPAz7JiZ[NameSpace]
+image::https://drive.google.com/uc?id=1Tr3UYV5tSLcfPB1IyQ9VwE9buPAz7JiZ[NameSpace] 
 
 You can either set your own project Namespace and adapt the code to the new Namespace or just input the default project
 namespace that requires no editing: "AIPlayGround" 
