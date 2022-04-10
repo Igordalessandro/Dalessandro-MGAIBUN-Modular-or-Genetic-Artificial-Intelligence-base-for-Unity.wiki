@@ -3,7 +3,7 @@ the next step is setting up the correct namespace for your project. to do that o
 
 Select "Editor" from the settings list and scroll down to "Root namespace".  
 
-![RootNamespace](https://user-images.githubusercontent.com/43395153/162620811-3971c8a8-7986-493a-806c-7dd39aa58167.jpg)
+![RootNamespace](assets/images/rootname.jpg)
 
 You can either set your own project Namespace and adapt the code to the new Namespace or just input the default project
 namespace that requires no editing: "AIPlayGround" 
