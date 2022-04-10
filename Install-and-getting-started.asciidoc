@@ -3,7 +3,7 @@ the next step is setting up the correct namespace for your project. to do that o
 
 Select "Editor" from the settings list and scroll down to "Root namespace".  
 
-![ ](https://user-images.githubusercontent.com/43395153/162620344-772f5c42-5e8b-4d75-a678-591092565c02.png)
+[ ](https://user-images.githubusercontent.com/43395153/162620344-772f5c42-5e8b-4d75-a678-591092565c02.png)
 
 You can either set your own project Namespace and adapt the code to the new Namespace or just input the default project
 namespace that requires no editing: "AIPlayGround" 
