@@ -45,4 +45,4 @@ Make a **NEED** call it Health make is awalys full and set it to destroy the gam
 It **SHOULD** be possible to make almost anything using this system. 
 the part where the is actual code starts at the next part, but it's quite simple.
 
-i wonder if some one manages to makes it capable of abstract tought will it become conscious.
+PS: i wonder if some one manages to makes it capable of abstract tought will it become conscious.
