@@ -1,0 +1,8 @@
+Start with a normal unity build (this project was made for 2021.2.3f8), and place all folders inside the project diretory.  
+the next step is setting up the correct namespace for your project. to do that open: *Edit -> Project settings*  
+
+Select "Editor" from the settings list and scroll down to "Root namespace".  
+image::https://user-images.githubusercontent.com/43395153/162620034-534c7500-a593-472c-8f73-612424a2b8e2.png[NameSpace]
+You can either set your own project Namespace and adapt the code to the new Namespace or just input the default project
+namespace that requires no editing: "AIPlayGround" 
+

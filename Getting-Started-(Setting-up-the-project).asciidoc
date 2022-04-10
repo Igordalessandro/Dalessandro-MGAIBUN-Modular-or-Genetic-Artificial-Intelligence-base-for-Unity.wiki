@@ -1,2 +1,0 @@
-Start with a normal unity build (this project was made for 2021.2.3f8), and place all folders inside the project diretory.  
-the next step is setting up the correct namespace for your project.
