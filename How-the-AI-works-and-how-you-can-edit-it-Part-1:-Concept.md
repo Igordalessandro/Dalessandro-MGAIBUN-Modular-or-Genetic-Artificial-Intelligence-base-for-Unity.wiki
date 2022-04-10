@@ -31,13 +31,15 @@ Objects proprieties are what the AI can undestand from GameObjects. If you want 
 Here some examples to get the general feeling:
 
 Want to make the AI Roam while idle?  
-Make it a **need** once it has nothing better to do (like pleasantness is 0).  
+Make it a **NEED** once it has nothing better to do (like pleasantness is 0).  
 
 want to make the AI hear stuff?  
-Make a **sensor** that pools GameObjects into the communication system if in a set range of the AI.
+Make a **SENSOR** that pools GameObjects into the communication system if in a set range of the AI.
 
 Want to make the AI thrist?  
-Make a **need** that makes it feel unpleasant and an **interactable (Objects proprieties)** that marks down GameObjects as drinkable.
+Make a **NEED** that makes it feel unpleasant and an **interactable (Objects proprieties)** that marks down GameObjects as drinkable.
 
 Want to make the AI killable?  
-Make a **need** call it Health make is awalys full and set it to destroy the gameObject if it reaches 0. Make an Object that shoot Bulets or something. Set the bullets as some sort of **interactable (Objects proprieties)** that trigger health loss on contact.
+Make a **NEED** call it Health make is awalys full and set it to destroy the gameObject if it reaches 0. Make an Object that shoot Bulets or something. Set the bullets as some sort of **interactable (Objects proprieties)** that trigger health loss on contact.
+
+It **SHOULD** be possible to make almost anything using this system.
