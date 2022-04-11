@@ -2,6 +2,8 @@
 
 this Communication Network is a bare minimum concept. You can also make your own Communication Network, but it's important to undestand what is going on if you want to use this system or make a new one. This is supossed to work like a mind that has no memory.
 
+TODO: Topology
+
 # Connecting the modules
 
 First of all: All the lists are owned by the mind (ActorController object). The lists shoudl be passed on to the modules as they are summoned and connected to the mind.
@@ -241,3 +243,4 @@ The numbers are the Pleasantness of each state.
 the strings are the description of each state.
 The state is set by the "actualNeedState" var. This var that is a percentage of how hungry the AI is (daily kcal need = 100%, in relation of what i has eaten.)
 
+TODO: Warp it up
