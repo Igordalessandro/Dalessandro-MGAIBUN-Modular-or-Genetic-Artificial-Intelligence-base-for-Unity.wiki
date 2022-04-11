@@ -2,7 +2,10 @@
 
 this Communication Network is a bare minimum concept. You can also make your own Communication Network, but it's important to undestand what is going on if you want to use this system or make a new one. This is supossed to work like a mind that has no memory.
 
-TODO: Topology
+## Map of the network:
+![image](https://user-images.githubusercontent.com/43395153/162711024-cd393e55-caf6-4100-9eab-5a1ee8214e7f.png)  
+*note that the lists that are sent create a dynamic link (vector) between the modules, they are not necessarily read only.*
+
 
 # Connecting the modules
 
@@ -243,4 +246,6 @@ The numbers are the Pleasantness of each state.
 the strings are the description of each state.
 The state is set by the "actualNeedState" var. This var that is a percentage of how hungry the AI is (daily kcal need = 100%, in relation of what i has eaten.)
 
-TODO: Warp it up
+# Creating new AI modules.
+
+In order to create new modules it will be necessary to link it to the ActorController. I hope this page will be enough to help maping out wich module will require wich list and so on.
