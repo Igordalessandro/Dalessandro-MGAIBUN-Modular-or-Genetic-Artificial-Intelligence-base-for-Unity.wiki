@@ -22,8 +22,10 @@ public class DetectedObject
         public int Index;
         (...)
 ```
+the DetectedObject is the most important piece of informationt since it contains the actual object.  
+the other lists provide control and support to the **__controlListOfIndexesAndPackedObjects__**.
 
-
+The **indexesByDistance** keeps the indexes sorted by the distance (nearest to farthest) with the pair <float, int>. It's usefull if for modules looking for objects with Properties that are interactable with themselves.
 
 
 
