@@ -4,7 +4,7 @@ this Communication Network is a bare minimum concept. You can also make your own
 
 ## Map of the network:
 ![image](https://user-images.githubusercontent.com/43395153/162711024-cd393e55-caf6-4100-9eab-5a1ee8214e7f.png)  
-*note that the lists that are sent create a dynamic link (vector) between the modules, they are not necessarily read only.*
+*note that the lists that are sent create a dynamic link (pointer) between the modules, they are not necessarily read only.*
 
 
 # Connecting the modules
