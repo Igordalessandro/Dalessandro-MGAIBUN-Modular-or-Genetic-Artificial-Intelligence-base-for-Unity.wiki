@@ -27,5 +27,5 @@ the other lists provide control and support to the **__controlListOfIndexesAndPa
 
 The **indexesByDistance** keeps the indexes sorted by the distance (nearest to farthest) with the pair <float, int>. It's usefull if for modules looking for objects with Properties that are interactable with themselves.
 
-
+the **amountOfSensorsPickingUpEachObject ** is a list that tracks the number of sensors picking up each object. This is important to avoid creating duplicates inside the **__controlListOfIndexesAndPackedObjects__** list. It's also used to decide who is responsabile for the deletion of each object from the pool.
 
