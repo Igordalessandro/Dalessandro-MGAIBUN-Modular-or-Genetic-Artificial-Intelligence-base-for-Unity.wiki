@@ -1,4 +1,4 @@
-# How giving new modules to the AI works.
+# How AI recives new modules/genes/scripts.
 ```
        void Awake() {
             // TODO : make a constructor for this (external class)
@@ -89,7 +89,7 @@ Once that is done and out of way, it's time to keep a control list of the module
 ```
 There are severay ways of doing that. I kept the script control linked with the interface type and state (like "offWorldSensorComponent" for child objects).  
 
-# How creating new modules to the AI works.
+# How create new modules to the AI.
 
 To create a new module it will be necessary to initialize the module using the already made structure on the Awake function or making a new way for the Actorcontroller recive what modules it should use (like a preset xml configuration file or something). After the module is initialized with it's actual adress and assembly reference it's time to filter it out if necessary. If the cenario requires new interface types or child/parent objects there will be the need of changing the filtering code to adpat to the situation.  
 
