@@ -10,7 +10,7 @@ namespace that requires no editing: "AIPlayGround"
 
 This step is needed since the AI is capable of creating scripted objects. If the AI fails to create eyes or feel hungry you did something wrong with the instalation.  
 
-### Note:  
+### Note about layers:
 If you want to use the Vision Sensor example you need to have 2 layers:  
 -> Solid (blocks vision)  
 -> Entities (objects that are marked for interpretation by the sensors)  
