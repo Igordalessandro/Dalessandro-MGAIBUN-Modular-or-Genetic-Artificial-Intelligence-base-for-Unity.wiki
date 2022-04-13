@@ -13,6 +13,7 @@ once the 3 parts are understood the rest of the wiki is for non-important featur
 
 [EyeVision](https://github.com/Igordalessandro/Dalessandro-MGAIBUN-Modular-or-Genetic-Artificial-Intelligence-base-for-Unity/wiki/Extra-documentation:-EyeVision.)  
 [WorldEngine Entity](https://github.com/Igordalessandro/Dalessandro-MGAIBUN-Modular-or-Genetic-Artificial-Intelligence-base-for-Unity/wiki/Extra-documentation:-WorldEngine.)  
+[NormalEdible](https://github.com/Igordalessandro/Dalessandro-MGAIBUN-Modular-or-Genetic-Artificial-Intelligence-base-for-Unity/wiki/Extra-documentation:-NormalEdible)
 
 i would like to remind that this project has no dependences other than unity. It's made from scratch by myself and does not use any assets or anything like that. 
 
